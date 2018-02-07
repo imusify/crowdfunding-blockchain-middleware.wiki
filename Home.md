@@ -7,8 +7,8 @@ General
 
 API Requests
 
-* Create crowdfunding
-* Get crowdfunding balance
+* [Create crowdfunding](#create-crowdfunding)
+* [Get crowdfunding balance](#get-crowdfunding-balance)
 
 ---
 
