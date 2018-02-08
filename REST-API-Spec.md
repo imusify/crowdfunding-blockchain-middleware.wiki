@@ -7,6 +7,7 @@ General
 
 API Requests
 
+* [Create wallet](#create-wallet)
 * [Create crowdfunding](#create-crowdfunding)
 * [Get IMU balance](#get-imu-balance)
 
@@ -35,6 +36,29 @@ If the API request does not include a valid access token, the REST api returns `
 ---
 
 # API Calls
+
+
+## Create wallet
+
+Create a new wallet.
+
+**Request**
+
+    POST /wallets/create
+    {
+      password: string  # minimum 8 characters
+    }
+
+**Response**
+
+Success: `200 OK`
+
+    {
+      address: string
+      nep2_key: string  # nep2 encrypted private key
+    }
+
+---
 
 ## Create crowdfunding
 
