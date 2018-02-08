@@ -38,13 +38,13 @@ If the API request does not include a valid access token, the REST api returns `
 
 ## Create crowdfunding
 
-Create a new crowdfunding campaign. Returns the public address where participants can send NEO and GAS to, and a NEP-2 encrypted private key.
+Create a new crowdfunding campaign. Returns the public address where participants can send IMU tokens to.
 
 **Request**
 
     POST /crowdfunding/create
     {
-      walletPassword: string
+      memberAddresses: string[]
     }
 
 **Response**
@@ -52,27 +52,25 @@ Create a new crowdfunding campaign. Returns the public address where participant
 Success: `200 OK`
 
     {
-      address: string
-      nep2_key: string  # nep2 encrypted private key
+      crowdfundingAddress: string
     }
 
 ---
 
 ## Get crowdfunding balance
 
-Get the current NEO and GAS balances of a crowdfunding address
+Get the current IMU balances of an address
 
 **Request**
 
-    GET /crowdfunding/{address}
+    GET /imuBalance/{address}
 
 **Response**
 
 Success: `200 OK`
 
     {
-      balanceNeo: string
-      balanceGas: string
+      balanceImu: string
     }
 
 
