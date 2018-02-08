@@ -8,7 +8,7 @@ General
 API Requests
 
 * [Create crowdfunding](#create-crowdfunding)
-* [Get crowdfunding balance](#get-crowdfunding-balance)
+* [Get IMU balance](#get-imu-balance)
 
 ---
 
@@ -57,7 +57,7 @@ Success: `200 OK`
 
 ---
 
-## Get crowdfunding balance
+## Get IMU balance
 
 Get the current IMU balances of an address
 
