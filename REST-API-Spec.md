@@ -10,6 +10,7 @@ API Requests
 * [Create wallet](#create-wallet)
 * [Create crowdfunding](#create-crowdfunding)
 * [Get IMU balance](#get-imu-balance)
+* [Get total amount of contributions for a crowdfunding address](#get-total-contributions-for-a-crowdfunding-address)
 
 ---
 
