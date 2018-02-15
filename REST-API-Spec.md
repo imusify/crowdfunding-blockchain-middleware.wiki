@@ -97,4 +97,23 @@ Success: `200 OK`
       balanceImu: string
     }
 
+---
+
+## Get total contributions for a crowdfunding address
+
+Get the total amount of IMU contributed to a crowdfunding address
+
+**Request**
+
+    GET /crowdfundingTotalContributions/{address}
+
+**Response**
+
+Success: `200 OK`
+
+    {
+      crowdfundingTotalImu: string
+    }
+
+
 
