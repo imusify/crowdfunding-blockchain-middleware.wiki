@@ -95,9 +95,10 @@ Get the current IMU balances of an address
 Success: `200 OK`
 
     {
-      balanceImu: string
+      balanceImu: int
     }
 
+`balanceImu` is an integer which includes 8 decimals. so if a user owns 10.5 IMU, `balanceImu` is `1050000000`
 ---
 
 ## Get total contributions for a crowdfunding address
