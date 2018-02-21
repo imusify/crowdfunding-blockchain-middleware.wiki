@@ -98,7 +98,8 @@ Success: `200 OK`
       balanceImu: int
     }
 
-`balanceImu` is an integer which includes 8 decimals. so if a user owns 10.5 IMU, `balanceImu` is `1050000000`
+`balanceImu` is an integer which includes 8 decimals. For instance, if a user owns 10.5 IMU, `balanceImu` is `1050000000`.
+
 ---
 
 ## Get total contributions for a crowdfunding address
@@ -114,8 +115,8 @@ Get the total amount of IMU contributed to a crowdfunding address
 Success: `200 OK`
 
     {
-      crowdfundingTotalImu: string
+      crowdfundingTotalImu: int
     }
 
 
-
+`crowdfundingTotalImu` is an integer which includes 8 decimals. For instance, if the total contributions were 10.5 IMU, `crowdfundingTotalImu` would be `1050000000`.
