@@ -120,3 +120,42 @@ Success: `200 OK`
 
 
 `crowdfundingTotalImu` is an integer which includes 8 decimals. For instance, if the total contributions were 10.5 IMU, `crowdfundingTotalImu` would be `1050000000`.
+
+
+---
+
+## Get total contributions for a crowdfunding address
+
+Get the total number of contributions (transfers) to this address.
+
+**Request**
+
+    GET /crowdfundingNumContributions/{address}
+
+**Response**
+
+Success: `200 OK`
+
+    {
+      crowdfundingNumContributions: int
+    }
+
+
+
+
+---
+
+
+## Reward {address} with $IMU
+
+Reward the specified address with $IMU
+
+**Request**
+
+    POST /imu/reward
+    {
+      address: string
+    }
+**Response**
+
+Success: `200 OK`
