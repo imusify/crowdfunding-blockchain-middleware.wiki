@@ -11,6 +11,8 @@ API Requests
 * [Create crowdfunding](#create-crowdfunding)
 * [Get IMU balance](#get-imu-balance)
 * [Get total amount of contributions for a crowdfunding address](#get-total-contributions-for-a-crowdfunding-address)
+* [Get total number of contributions for a crowdfunding address]()
+* [Reward {address} with $IMU](#reward-address-with-imu)
 
 ---
 
@@ -124,7 +126,7 @@ Success: `200 OK`
 
 ---
 
-## Get total contributions for a crowdfunding address
+## Get total number of contributions for a crowdfunding address
 
 Get the total number of contributions (transfers) to this address.
 
